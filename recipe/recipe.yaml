@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: slippers
-  version: "0.7.1"
+  version: "0.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/slippers-${{ version }}.tar.gz
-  sha256: 686cc3faba2de23da840e1d66d2bbf10d6ee205510545633e1a709943eee5649
+  sha256: 75f9e9a0a524f22d5d5a4d76e7cac76da2cd9b2cbbd4626a47ff1688afb45093
 
 build:
   number: 0
