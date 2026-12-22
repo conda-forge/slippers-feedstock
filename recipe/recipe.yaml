@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: slippers
-  version: "0.8.0"
+  version: "0.8.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/slippers-${{ version }}.tar.gz
-  sha256: 75f9e9a0a524f22d5d5a4d76e7cac76da2cd9b2cbbd4626a47ff1688afb45093
+  sha256: 7bbc304c46a653c11243f2cc14570975e3e031295e22160f13f305b489a6431c
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
     - uv-build >=0.10.12,<0.11.0
     - python ${{ python_min }}.*
   run:
-    - django >=3.2
+    - django >=5.2
     - python >=${{ python_min }}
     - pyyaml >=5.4.0
     - typeguard >=2.13.3,<3
